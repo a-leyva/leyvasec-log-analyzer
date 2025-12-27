@@ -1,27 +1,38 @@
-Linux Log Analyzer – Security Monitoring Tool
-📌 Overview
+# Linux Log Analyzer – Security Monitoring Tool
 
-This tool analyzes Linux authentication logs (/var/log/auth.log) to identify potential security threats such as:
+## 📌 Overview
 
-Repeated failed login attempts
+This tool analyzes Linux authentication logs (`/var/log/auth.log`) to identify
+potential security threats such as:
 
-Attempts using invalid users
+- Repeated failed login attempts
+- Attempts using invalid users
+- Successful root logins
+- Logins during suspicious time windows
 
-Successful root logins
+This project demonstrates **security monitoring, log parsing, and detection logic** —
+skills highly relevant for **SOC analysts, cybersecurity engineers, and blue-team roles**.
 
-Logins during suspicious time windows
+---
 
-This project demonstrates security monitoring, log parsing, and detection logic — skills relevant for SOC analysts, cybersecurity engineers, and blue-team roles.
+## 🔧 Features
 
-🔧 Features
+- Regex-based parsing of authentication logs
+- Rule-based detection of suspicious login times
+- Summary reporting of key security events
+- Easily extendable with additional detection rules:
+  - GeoIP lookups
+  - Brute-force thresholds
+  - SIEM integrations
 
-Regex-based parsing of log anomalies
+---
 
-Rule-based suspicious time detection
+## ▶️ Usage
 
-Summary reporting of key security events
+Run the analyzer with root privileges:
 
-Easy to extend with more rules (geo-IP lookup, brute-force thresholds, etc.)
+```bash
+sudo python3 analyzer.py
 
 ▶️ Usage
 sudo python3 analyzer.py
